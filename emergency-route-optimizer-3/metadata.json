@@ -1,0 +1,6 @@
+{
+  "name": "Emergency Route Optimizer",
+  "description": "Intelligent emergency vehicle routing system for urban mobility with real-time traffic analysis and dynamic rerouting.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
